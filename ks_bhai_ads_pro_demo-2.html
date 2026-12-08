@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>KS BHAI ADS PRO — Demo Dashboard</title>
+<style>
+:root{--bg:#090909;--panel:#151515;--panel2:#1d1d1d;--gold:#d8ad45;--gold2:#f3d889;--text:#f5f1e7;--muted:#a9a397;--line:#34302a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+.wrap{max-width:1200px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding:10px 0 22px}
+.brand{font-weight:900;letter-spacing:1.5px;font-size:23px}.brand span{color:var(--gold)}.tag{color:var(--muted);font-size:12px;margin-top:5px}
+.badge{border:1px solid #80652b;color:var(--gold2);border-radius:30px;padding:8px 12px;font-size:12px}
+h1{font-size:27px;margin:28px 0 6px}.sub{color:var(--muted);margin:0 0 22px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:18px;min-height:112px}
+.label{font-size:12px;color:var(--muted)}.value{font-size:27px;font-weight:800;margin-top:13px;color:var(--gold2)}.note{font-size:11px;color:var(--muted);margin-top:7px}
+.section{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;margin-top:16px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.panel h2{font-size:16px;margin:0 0 16px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}.row:last-child{border:0}.muted{color:var(--muted)}
+.bar{height:9px;background:#302b20;border-radius:20px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;width:68%;background:linear-gradient(90deg,#987225,var(--gold2));border-radius:20px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.btn{border:1px solid #8d6c2b;background:#241d0e;color:var(--gold2);padding:11px 15px;border-radius:9px;font-weight:700;font-size:13px}
+.notice{margin-top:18px;padding:14px;border:1px solid #6e5525;background:#1d180d;color:#e8d6a4;border-radius:10px;font-size:12px;line-height:1.55}
+footer{color:#777;font-size:11px;text-align:center;padding:25px 0 10px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.section{grid-template-columns:1fr}.wrap{padding:15px}.brand{font-size:19px}}
+@media(max-width:390px){.grid{grid-template-columns:1fr 1fr}.value{font-size:22px}.badge{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><div class="brand">KS BHAI <span>ADS PRO</span></div><div class="tag">ADS REPORTING & TRACKING • DEMO</div></div>
+    <div class="badge">DEMO MODE · NOT CONNECTED TO META</div>
+  </header>
+  <main>
+    <h1>Dashboard Overview</h1>
+    <p class="sub">Sample reporting layout for a lawful, Meta-approved business.</p>
+    <div class="grid">
+      <div class="card"><div class="label">Ad Accounts</div><div class="value">02</div><div class="note">Sample connected accounts</div></div>
+      <div class="card"><div class="label">Campaigns</div><div class="value">08</div><div class="note">Demo data only</div></div>
+      <div class="card"><div class="label">Website Visits</div><div class="value">1,240</div><div class="note">Illustrative count</div></div>
+      <div class="card"><div class="label">Form Leads</div><div class="value">86</div><div class="note">Illustrative count</div></div>
+    </div>
+    <div class="section">
+      <section class="panel">
+        <h2>Campaign Performance</h2>
+        <div class="row"><span>Campaign Alpha</span><strong>Active · Demo</strong></div>
+        <div class="row"><span class="muted">Spend</span><strong>₹2,450</strong></div>
+        <div class="row"><span class="muted">Website visits</span><strong>740</strong></div>
+        <div class="row"><span class="muted">Form submissions</span><strong>51</strong></div>
+        <div class="row"><span class="muted">Cost per lead</span><strong>₹48.04</strong></div>
+        <div class="label" style="margin-top:17px">Sample budget usage</div><div class="bar"><i></i></div>
+      </section>
+      <section class="panel">
+        <h2>Tracking Health</h2>
+        <div class="row"><span>Website event tracking</span><strong class="muted">Not connected</strong></div>
+        <div class="row"><span>Meta Pixel</span><strong class="muted">Setup required</strong></div>
+        <div class="row"><span>Conversions API</span><strong class="muted">Setup required</strong></div>
+        <div class="row"><span>Data sync</span><strong class="muted">Demo only</strong></div>
+        <div class="actions"><button class="btn" onclick="alert('Demo only. Meta connection is not configured.')">Connect Meta (demo)</button><button class="btn" onclick="alert('This prototype uses sample data only.')">View report</button></div>
+      </section>
+    </div>
+    <div class="notice"><strong>Important:</strong> This is a front-end prototype with sample figures. It does not log in to Facebook, access ad accounts, publish campaigns, or collect real visitor/lead data. A production version requires a secure backend, Meta app review and permissions, OAuth, and privacy-compliant event tracking. Never place an App Secret or access token in this HTML file.</div>
+  </main>
+  <footer>KS BHAI ADS PRO · Prototype v1 · Replace sample figures only after an authorized, compliant integration.</footer>
+</div>
+</body>
+</html>
